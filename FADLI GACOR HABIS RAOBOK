@@ -16,7 +16,7 @@ pcall(function()
 end)
 
 if setfpscap then
-    setfpscap(45)
+    setfpscap(46)
 end
 
 settings().Rendering.QualityLevel = 0
@@ -97,16 +97,16 @@ local function destroyPotato(obj)
         end
 
         if obj:IsA("Model") then
-            obj.LevelOfDetail = 1
+            obj.LevelOfDetail = 0
         end
         
             if obj:IsA("MaterialVariant") then
-            obj:Destroy()
+             obj.Transparency = 1           
         end
 
         if obj:IsA("FaceInstance") then
             obj.Transparency = 1
-            obj.Shiny = 0
+            obj.Shiny = 1
         end
     end)
 end
